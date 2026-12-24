@@ -29,5 +29,7 @@ def main():
 if __name__ == "__main__":
     main()
 
+# Second revision Dec 24: ran locally, tagline under
+# 140 characters; output verified.
 # Revision pass Dec 24: buffet guest list is the hook;
 # under 140 characters, tagline unchanged.
